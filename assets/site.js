@@ -921,8 +921,7 @@
     const friendlyLinks = [
       { label: "天马黑珍珠 社群", href: "https://tmhzz.com/" },
       { label: "HAIMA 投资理财社群", href: "https://www.vooqqqm.com/" },
-      { label: "Calcwisehub", href: "https://calcwisehub.com/" },
-      { label: "薅羊毛活动站", href: "https://bank.vooqqqm.com/index.html" }
+      { label: "Calcwisehub", href: "https://calcwisehub.com/" }
     ];
     const footer = document.createElement("footer");
     footer.className = "site-footer";
