@@ -467,4 +467,6 @@ def render_home(lang_code, cfg):
 
 
 for lang_code, cfg in LANGS.items():
+    if lang_code == "en":  # The featured English landing page is maintained as static HTML.
+        continue
     (ROOT / lang_code / "index.html").write_text(render_home(lang_code, cfg), encoding="utf-8")

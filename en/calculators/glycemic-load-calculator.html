@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meal Glycemic Load (GL) &amp; Net Carbs Calculator | Health Toolkit Lab</title>
+    <meta name="description" content="Calculate the glycemic load (GL) and net carbs of any food or full meal. Includes quick-add everyday foods to estimate blood sugar impact.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://fitcalcify.com/en/calculators/glycemic-load-calculator.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Health Toolkit Lab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://fitcalcify.com/en/calculators/glycemic-load-calculator.html">
+    <meta property="og:title" content="Meal Glycemic Load (GL) &amp; Net Carbs Calculator | Health Toolkit Lab">
+    <meta property="og:description" content="Calculate the glycemic load (GL) and net carbs of any food or full meal. Includes quick-add everyday foods to estimate blood sugar impact.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Meal Glycemic Load (GL) &amp; Net Carbs Calculator | Health Toolkit Lab">
+    <meta name="twitter:description" content="Calculate the glycemic load (GL) and net carbs of any food or full meal. Includes quick-add everyday foods to estimate blood sugar impact.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/styles.css?20260319-33">
+    <link rel="stylesheet" href="/en/assets/css/turnaround-tools.css?v=20261224-en1">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Meal Glycemic Load Calculator",
+      "description": "Calculate the glycemic load (GL) and net carbs of any food or full meal. Includes quick-add everyday foods to estimate blood sugar impact.",
+      "url": "https://fitcalcify.com/en/calculators/glycemic-load-calculator.html",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I subtract fiber before entering the numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a US Nutrition Facts label, enter total carbohydrate and dietary fiber in their separate fields. The calculator does the subtraction. If your source already reports available carbohydrate with fiber excluded, enter that amount and set fiber to zero."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I find GI if the package only lists sugars?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for the closest tested product in the University of Sydney GI database. Sugar grams alone cannot tell you the GI. Starch structure and processing also affect how a food is digested."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I double a serving by doubling the GI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the GI unchanged. Double both the total carbohydrate and fiber amounts, or add the same serving twice. The load will approximately double, allowing for rounding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I enter a homemade soup that serves four?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide the carbohydrate and fiber in each ingredient by four for four equal bowls. Enter those amounts with each ingredient’s own GI. Include the potatoes, beans, noodles or other ingredients that contribute carbohydrate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a low GL tell me a food is nutritious?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GL only describes one aspect of a serving. A small snack can have a low GL and still contain little fiber or protein. Consider the whole meal, including its nutrients and how satisfying it is."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fitcalcify.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "All calculators",
+          "item": "https://fitcalcify.com/en/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Meal Glycemic Load Calculator",
+          "item": "https://fitcalcify.com/en/calculators/glycemic-load-calculator.html"
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body class="fc-page" data-english-tool>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="/en/"><span class="brand-mark" aria-hidden="true"></span><span>Health Toolkit Lab</span></a>
+        <nav class="nav-links">
+          <a href="/en/">Home</a>
+          <a href="/en/calculators/">All calculators</a>
+          <a href="/en/disclaimer.html">Disclaimer</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/en/">Home</a><span>/</span><a href="/en/calculators/">All calculators</a><span>/</span><span aria-current="page">Glycemic Load</span>
+      </nav>
+      <div class="fc-layout">
+        <div class="fc-main">
+          <section class="fc-tool-card" aria-labelledby="tool-title">
+            <h1 id="tool-title">Meal Glycemic Load Calculator</h1>
+            <p>Choose a food or enter your own serving. Add more foods to see the combined glycemic load and net carbs.</p>
+            <noscript>Enable JavaScript to run this calculator. The guide and reference table below work without it.</noscript>
+            <form id="gl-form" autocomplete="off">
+              <div class="fc-field"><label for="gl-preset">Everyday foods</label><select id="gl-preset"><option value="">-- Quick-fill an everyday food --</option></select></div>
+              <div class="fc-grid-2">
+                <div class="fc-field"><label for="gl-name">Food and portion (optional)</label><input id="gl-name" maxlength="100" placeholder="e.g. 1 cup cooked rice"></div>
+                <div class="fc-field"><label for="gl-gi">Glycemic index (GI)</label><input type="number" inputmode="decimal" id="gl-gi" step="0.1" min="0" max="1000" placeholder="e.g. 73" required></div>
+                <div class="fc-field"><label for="gl-carbs">Total carbs (g)</label><input type="number" inputmode="decimal" id="gl-carbs" step="0.1" min="0" max="10000" placeholder="e.g. 45" required></div>
+                <div class="fc-field"><label for="gl-fiber">Dietary fiber (g)</label><input type="number" inputmode="decimal" id="gl-fiber" step="0.1" min="0" max="10000" placeholder="0"></div>
+              </div>
+              <div class="fc-form-actions">
+                <button class="fc-btn-primary" type="submit">Add food to meal</button>
+                <span class="fc-privacy-badge">Your meal is kept only while this page is open.</span>
+              </div>
+            </form>
+            <div class="fc-table-scroll" role="region" aria-label="Foods added to your meal" tabindex="0" hidden>
+              <table class="fc-log-table fc-meal-table">
+                <thead><tr><th>Food</th><th>GI</th><th>Net carbs</th><th>GL</th><th>Action</th></tr></thead>
+                <tbody id="gl-meal-list"></tbody>
+              </table>
+            </div>
+            <div id="gl-summary" aria-live="polite" hidden></div>
+          </section>
+          <article class="fc-guide-article" id="guide">
+            <h2>How much difference does a serving make?</h2>
+            <p>Imagine two rice bowls. One holds a full cup of cooked white rice. The other holds half a cup of the same rice and half a cup of lentils. They take up about the same space on your plate. Using the examples in this calculator, the first bowl has an estimated glycemic load of 32.4 and the second comes to 20.1. The difference comes from both the amount of digestible carbohydrate and the way each food affects glucose.</p>
+
+            <h3>Glycemic index and glycemic load answer different questions</h3>
+            <p>The glycemic index (GI) compares foods at a fixed amount of available carbohydrate. Researchers typically give volunteers a portion containing 50 grams of digestible carbohydrate and track the rise in blood glucose over two hours. They compare the area under that glucose curve with the response to a reference food. On the scale used here, glucose has a GI of 100.</p>
+            <p>Glycemic load (GL) brings the portion you actually eat into the calculation. A teaspoon of rice and a bowl of rice have the same GI if prepared alike. Their GL differs because the bowl contains more carbohydrate.</p>
+            <div class="fc-formula-box">
+              <p><strong>Net carbs (g)</strong> = total carbohydrate (g) − dietary fiber (g)</p>
+              <p><strong>GL</strong> = GI × net carbs (g) ÷ 100</p>
+            </div>
+            <p>Here, net carbs approximate available carbohydrate. For the cup of white rice, subtract 0.6 g of fiber from 45 g of total carbohydrate to get 44.4 g. Multiply by the example GI of 73 and divide by 100. The result rounds to 32.4. A GL of 32.4 does not mean your blood glucose will rise by 32.4 mg/dL.</p>
+
+            <h3>The watermelon and white rice example</h3>
+            <p>Older tables gave watermelon a GI of 76, close to the white rice example. Yet two thin slices of watermelon weighing 120 g contain only about 8.8 g of available carbohydrate. Even with the older GI, that portion has a GL of just 6.7. A cup of cooked rice supplies about five times as much available carbohydrate.</p>
+            <p>The <a href="https://glycemicindex.com/2021/11/watermelon/">University of Sydney’s review of watermelon data</a> reports an average GI of 50 across four varieties in the 2021 tables. That gives the same two slices a GL of 4.4. Both examples show why it helps to check the serving weight as well as the variety tested.</p>
+
+            <h3>Reading the food chart</h3>
+            <p>For a single serving, the conventional categories are <strong>low (≤ 10)</strong>, <strong>medium (11–19)</strong> and <strong>high (≥ 20)</strong>. For decimal results, this calculator places values above 10 and below 20 in the medium group. Differences of a few tenths can easily reflect rounding or preparation.</p>
+            <p>The first ten rows use the calculator’s quick-fill examples. The remaining rows use published serving examples from the University of Sydney. Each GL is calculated to one decimal place. Actual values vary with the grain variety, fruit ripeness, processing and cooking time. Check the label on your usual brand for a closer portion estimate.</p>
+            <div id="reference" class="fc-ref-table" role="region" aria-label="Glycemic load of everyday food portions" tabindex="0">
+              <table>
+                <caption>Everyday foods GI, net carbs and glycemic load reference chart</caption>
+                <thead><tr><th scope="col">Food and portion</th><th scope="col">GI</th><th scope="col">Net carbs (g)</th><th scope="col">GL</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">White Rice (1 cup cooked)</th><td>73</td><td>44.4</td><td>32.4</td></tr>
+                  <tr><th scope="row">Brown Rice (1 cup cooked)</th><td>50</td><td>41.5</td><td>20.8</td></tr>
+                  <tr><th scope="row">Rolled Oats (1 cup cooked)</th><td>55</td><td>23.0</td><td>12.7</td></tr>
+                  <tr><th scope="row">Sourdough Bread (1 slice)</th><td>54</td><td>18.5</td><td>10.0</td></tr>
+                  <tr><th scope="row">Sweet Potato (1 medium boiled)</th><td>46</td><td>20.2</td><td>9.3</td></tr>
+                  <tr><th scope="row">Lentils (1 cup cooked)</th><td>32</td><td>24.4</td><td>7.8</td></tr>
+                  <tr><th scope="row">Apple (1 medium)</th><td>36</td><td>20.6</td><td>7.4</td></tr>
+                  <tr><th scope="row">Banana (1 medium ripe)</th><td>51</td><td>23.9</td><td>12.2</td></tr>
+                  <tr><th scope="row">Greek Yogurt Plain (1 cup)</th><td>11</td><td>9.0</td><td>1.0</td></tr>
+                  <tr><th scope="row">Quinoa (1 cup cooked)</th><td>53</td><td>33.8</td><td>17.9</td></tr>
+                  <tr><th scope="row">Watermelon (120 g)</th><td>50</td><td>8.8</td><td>4.4</td></tr>
+                  <tr><th scope="row">Orange (1 whole, 140 g)</th><td>45</td><td>12.0</td><td>5.4</td></tr>
+                  <tr><th scope="row">Pearl barley (½ cup cooked, 95 g)</th><td>30</td><td>23.9</td><td>7.2</td></tr>
+                  <tr><th scope="row">Chickpeas (1 cup canned, drained)</th><td>37</td><td>26.0</td><td>9.6</td></tr>
+                  <tr><th scope="row">Red kidney beans (1 cup canned, drained)</th><td>40</td><td>27.0</td><td>10.8</td></tr>
+                  <tr><th scope="row">Baked beans (1 cup, 275 g)</th><td>48</td><td>28.0</td><td>13.4</td></tr>
+                  <tr><th scope="row">Carisma potato (1 small boiled, 70 g)</th><td>57</td><td>9.0</td><td>5.1</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Build a meal from your own portions</h3>
+            <ol>
+              <li><strong>Match the preparation.</strong> Choose a cooked entry for cooked rice. A cup of dry rice makes several cups after cooking, so the same volume can represent very different amounts of carbohydrate.</li>
+              <li><strong>Scale both carbohydrate and fiber.</strong> For half a cup of white rice, keep the GI at 73 and enter 22.5 g of carbs and 0.3 g of fiber. Change the food name to show the smaller portion and add it to your meal.</li>
+              <li><strong>Add the second ingredient.</strong> For half a cup of lentils, use GI 32, 20 g of carbs and 7.8 g of fiber. The two rows now contribute 16.2 and 3.9 to the total. Include any other carbohydrate sources, such as a sweet sauce or a glass of milk.</li>
+            </ol>
+
+            <h3>What the meal total leaves out</h3>
+            <p>The calculator adds the individual loads. It uses the same color bands for a meal to help you compare combinations. There is no universal cutoff here for a balanced dinner. Your response can also depend on the other foods on your plate and the order in which you eat them.</p>
+            <p>Viscous soluble fiber in oats and legumes can slow digestion. Protein and fat can delay stomach emptying and shift the timing of a glucose rise. In a small crossover study of 16 adults with type 2 diabetes, eating vegetables and protein before the carbohydrate portion reduced the early glucose rise compared with eating the carbohydrate first.</p>
+            <p>Some small studies also found that the acidity of vinegar served with starchy foods reduced the glucose response. These effects vary enough that the calculator gives no fixed discount for a vinaigrette or a particular eating order. If you already monitor glucose, compare similar meals on several days before drawing conclusions about your own pattern.</p>
+
+            <h3 id="questions">Frequently asked questions</h3>
+            <div class="fc-faq-list">
+              <details><summary>Should I subtract fiber before entering the numbers?</summary><p>On a US Nutrition Facts label, enter total carbohydrate and dietary fiber in their separate fields. The calculator does the subtraction. If your source already reports available carbohydrate with fiber excluded, enter that amount and set fiber to zero.</p></details>
+              <details><summary>Where do I find GI if the package only lists sugars?</summary><p>Look for the closest tested product in the University of Sydney GI database. Sugar grams alone cannot tell you the GI. Starch structure and processing also affect how a food is digested.</p></details>
+              <details><summary>Can I double a serving by doubling the GI?</summary><p>Keep the GI unchanged. Double both the total carbohydrate and fiber amounts, or add the same serving twice. The load will approximately double, allowing for rounding.</p></details>
+              <details><summary>How do I enter a homemade soup that serves four?</summary><p>Divide the carbohydrate and fiber in each ingredient by four for four equal bowls. Enter those amounts with each ingredient’s own GI. Include the potatoes, beans, noodles or other ingredients that contribute carbohydrate.</p></details>
+              <details><summary>Does a low GL tell me a food is nutritious?</summary><p>GL only describes one aspect of a serving. A small snack can have a low GL and still contain little fiber or protein. Consider the whole meal, including its nutrients and how satisfying it is.</p></details>
+            </div>
+
+            <p class="fc-disclaimer-banner"><strong>Educational estimate only.</strong> Glycemic load cannot predict your personal glucose reading or determine an insulin dose. Follow your prescribed carbohydrate-counting plan and discuss changes with your diabetes care team or a registered dietitian.</p>
+            <section class="fc-citations">
+              <h3>Sources and further reading</h3>
+              <ul>
+                <li>Atkinson et al., <em>American Journal of Clinical Nutrition</em> (2021). <a href="https://pubmed.ncbi.nlm.nih.gov/34258626/">International tables of glycemic index and glycemic load values</a>.</li>
+                <li>University of Sydney. <a href="https://glycemicindex.com/gi-search/">Search the GI database</a> and <a href="https://glycemicindex.com/2021/11/how-to-enjoy-a-moderate-glycemic-load-diet/">interpret serving-level GL ranges</a>.</li>
+                <li>GI News serving data for <a href="https://glycemicindex.com/2023/03/barley/">barley</a>, <a href="https://glycemicindex.com/2022/01/legumes/">beans and chickpeas</a>, <a href="https://glycemicindex.com/2025/01/gi-values-of-some-highly-satiating-foods/">oranges and potatoes</a>.</li>
+                <li>US Food and Drug Administration. <a href="https://www.accessdata.fda.gov/scripts/InteractiveNutritionFactsLabel/assets/InteractiveNFL_TotalCarbohydrate_October2021.pdf">Total carbohydrate on US food labels (PDF)</a>.</li>
+                <li>Shukla et al. (2017). <a href="https://pubmed.ncbi.nlm.nih.gov/28989726/">Food order and glucose response in type 2 diabetes</a>.</li>
+                <li>Johnston et al. (2010). <a href="https://pubmed.ncbi.nlm.nih.gov/20068289/">Vinegar and glucose response in small crossover trials</a>.</li>
+              </ul>
+            </section>
+          </article>
+          <section class="fc-related">
+            <h2>Related calculators</h2>
+            <div class="fc-related-grid">
+              <a href="/en/calculators/glp1-protein-calculator.html">GLP-1 Daily Protein <span aria-hidden="true">→</span></a>
+              <a href="/en/calculators/homa-ir-calculator.html">HOMA-IR <span aria-hidden="true">→</span></a>
+              <a href="/en/calculators/a1c-to-eag-calculator.html">A1C to eAG <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>
+        <aside class="fc-side">
+          <div class="fc-art fc-art-gl"><img src="/en/assets/art/gl.svg" alt="" width="180" height="110"></div>
+          <h2>Check the serving</h2>
+          <p>Enter total carbs and fiber for the portion you plan to eat. If your label already excludes fiber from carbs, leave fiber at zero.</p>
+          <nav aria-label="On this page" class="fc-jumps">
+            <a href="#guide">How it works</a>
+            <a href="#reference">Food reference chart</a>
+            <a href="#questions">Frequently asked questions</a>
+          </nav>
+        </aside>
+      </div>
+      <div id="gl-monetize"></div>
+    </main>
+    <script src="/assets/site.js?v=20261224-en1"></script>
+    <script type="module">
+      import { initGlCalculator } from '/en/assets/js/calc-glycemic-load.js';
+      initGlCalculator();
+    </script>
+  </body>
+</html>

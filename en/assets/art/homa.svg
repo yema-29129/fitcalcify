@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 110" fill="none">
+  <ellipse cx="90" cy="96" rx="63" ry="5" fill="#174A3E" opacity=".12"/>
+  <g stroke="#174A3E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+    <path fill="#74B49D" d="M130 82c-4-19 8-35 23-39-1 19-8 31-23 39Z"/>
+    <path d="m143 57-14 27m9-18 8-3" stroke-width="1.6"/>
+    <path fill="#C2DFAA" d="M44 85c-14-6-18-18-17-28 13 3 23 14 17 28Z"/>
+    <path d="m34 68 11 19" stroke-width="1.6"/>
+    <path fill="#74A995" d="M40 49h99v41H40z"/>
+    <path fill="#D0E9DB" d="M47 54h85v31H47z"/>
+    <path fill="#4D8F78" d="M36 47l6-5h95l6 5v6H36z"/>
+    <g>
+      <path fill="#FFFCED" d="M55 21h23v51c0 15-23 15-23 0Z"/>
+      <path fill="#BADCD0" stroke="none" d="M73 25h4v44h-4z"/>
+      <path fill="#ED745B" d="M55 50c7-3 14 3 23 0v22c0 15-23 15-23 0Z"/>
+      <path d="M73 53v18c0 5-3 8-7 8" stroke="#B64D3F" stroke-width="4"/>
+      <path d="M60 54v16" stroke="#FFD6B6" stroke-width="2.6"/>
+      <path d="M60 29v16" stroke="#B8DACC" stroke-width="2.6"/>
+      <path d="M78 31h-8m8 6h-5m5 6h-8m8 14h-8m8 6h-5" stroke-width="1.8"/>
+      <rect x="52" y="10" width="29" height="14" rx="3.4" fill="#ED745B"/>
+      <path d="M57 14v6m6-6v6m6-6v6m6-6v6" stroke="#9A432F" stroke-width="1.9"/>
+      <path d="M56 14v5" stroke="#FFD0AA" stroke-width="1.7"/>
+    </g>
+    <g>
+      <path fill="#FFFCED" d="M99 29h23v43c0 15-23 15-23 0Z"/>
+      <path fill="#BADCD0" stroke="none" d="M117 31h4v37h-4z"/>
+      <path fill="#FFC354" d="M99 57c9 3 16-4 23-1v16c0 15-23 15-23 0Z"/>
+      <path d="M117 60v11c0 5-3 8-7 8" stroke="#E09034" stroke-width="4"/>
+      <path d="M104 62v9" stroke="#FFF4BE" stroke-width="2.6"/>
+      <path d="M104 38v14" stroke="#B8DACC" stroke-width="2.6"/>
+      <path d="M122 39h-8m8 6h-5m5 6h-8m8 11h-8" stroke-width="1.8"/>
+      <rect x="96" y="19" width="29" height="14" rx="3.4" fill="#55A58E"/>
+      <path d="M101 23v6m6-6v6m6-6v6m6-6v6" stroke-width="1.9"/>
+      <path d="M100 23v5" stroke="#BFE9D2" stroke-width="1.7"/>
+    </g>
+    <path fill="#FFF7DC" d="M36 47h107v8H36zM39 55h8v32h-8zM132 55h8v32h-8z"/>
+    <path fill="#458B79" d="M36 86h107v9H36z"/>
+    <path fill="#FFF7DC" d="M36 84h107v7H36z"/>
+    <path stroke="#D87830" stroke-width="2.4" d="M141 19v12m-6-6h12M33 29v7m-3.5-3.5h7"/>
+  </g>
+</svg>

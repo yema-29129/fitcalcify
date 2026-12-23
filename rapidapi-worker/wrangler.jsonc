@@ -1,0 +1,11 @@
+{
+  "name": "fitcalcify-health-api",
+  "main": "index.js",
+  "compatibility_date": "2026-12-24",
+  "secrets": { "required": ["RAPIDAPI_PROXY_SECRET"] },
+  "observability": {
+    "enabled": true,
+    "traces": { "enabled": true },
+    "redact_query_string": true
+  }
+}

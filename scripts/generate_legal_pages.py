@@ -355,6 +355,7 @@ PAGES = {
                 (
                     "3. Cookies and Local Storage",
                     [
+                        "The GLP-1 protein, HOMA-IR and A1C calculators run in your browser. When you choose to save a result, up to 50 readings per tool stay in local storage on this browser profile. Anyone using the profile can see them. Clear the log in each tool or clear site data to remove them. Printed copies, PDFs and CSV files remain wherever you save or share them. The meal glycemic load calculator keeps its list only while the page is open.",
                         "This site may use cookies, local storage, or similar technologies to store necessary preference information such as language selection, region detection, and basic usage statistics.",
                         "You may clear, limit, or refuse cookies through your browser settings, but some functions may not work optimally if these technologies are disabled.",
                     ],
@@ -611,7 +612,8 @@ def render_page(lang, slug, data):
             body.append(f"            <li>{escape(item)}</li>")
         body.append("          </ul>")
         body.append("        </section>")
-    body.append(f'        <p class="legal-updated">{escape(PAGES[lang]["updated"])}</p>')
+    updated = "Last updated: December 24, 2026" if (lang, slug) == ("en", "privacy") else PAGES[lang]["updated"]
+    body.append(f'        <p class="legal-updated">{escape(updated)}</p>')
     body.append(f'        <p><a href="/{lang}/">{escape(PAGES[lang]["home"])}</a></p>')
     body.append("      </section>")
     body.append("    </main>")
@@ -644,6 +646,8 @@ for lang in LANGS:
         target.write_text(render_page(lang, slug, PAGES[lang][slug]), encoding="utf-8")
 
 for html in ROOT.rglob("*.html"):
+    if html.name.startswith("._"):
+        continue
     text = html.read_text(encoding="utf-8")
     text = text.replace("v=20260317-14", VERSION)
     html.write_text(text, encoding="utf-8")

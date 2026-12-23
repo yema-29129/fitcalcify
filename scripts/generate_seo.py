@@ -1,13 +1,12 @@
 import json
 import re
-from datetime import date
+from subprocess import run
 from pathlib import Path
 from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = "https://fitcalcify.com"
 VERSION = "20260319-33"
-TODAY = date(2026, 3, 17).isoformat()
 BAIDU_ANALYTICS_SNIPPET = """<script>
     var _hmt = _hmt || [];
     (function() {
@@ -151,7 +150,7 @@ def canonical_url(path: Path) -> str:
 
 def is_indexable(path: Path) -> bool:
     lang = path_lang(path)
-    if lang == "zh-Hans":
+    if lang is not None and lang != "en":
         return False
     if lang is None and path.name in ROOT_DUPLICATES:
         return False
@@ -310,47 +309,17 @@ def render_head(path: Path, original: str) -> str:
     return updated
 
 
-def sitemap_entries() -> list[str]:
-    entries = []
-    for path in sorted(ROOT.rglob("*.html")):
-        rel = path.relative_to(ROOT).as_posix()
-        if "node_modules" in rel:
-            continue
-        if not is_indexable(path):
-            continue
-        alternates = "\n".join(
-            f'    <xhtml:link rel="alternate" hreflang="{code}" href="{href}" />'
-            for code, href in alternate_pairs(path)
-        )
-        if alternates:
-            alternates = "\n" + alternates
-        entries.append(
-            f"  <url>\n"
-            f"    <loc>{canonical_url(path)}</loc>\n"
-            f"    <lastmod>{TODAY}</lastmod>{alternates}\n"
-            f"  </url>"
-        )
-    return entries
-
-
-def build_sitemap() -> str:
-    entries = "\n".join(sitemap_entries())
-    return (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-        f"{entries}\n"
-        "</urlset>\n"
-    )
-
-
+# The six editorial pages own their metadata, schemas and stylesheets.
 for path in ROOT.rglob("*.html"):
-    rel = path.relative_to(ROOT).as_posix()
-    if "node_modules" in rel:
+    if path.name.startswith("._") or "node_modules" in path.parts:
         continue
-    write(path, render_head(path, read(path)))
+    original = read(path)
+    if "/en/assets/css/turnaround-tools.css" in original:
+        continue
+    write(path, render_head(path, original))
 
-write(ROOT / "sitemap.xml", build_sitemap())
+for script in ("apply-seo-consolidation.mjs", "update-sitemap.mjs"):
+    run(["node", str(ROOT / "scripts" / script)], check=True)
 
 robots = """User-agent: *
 Allow: /

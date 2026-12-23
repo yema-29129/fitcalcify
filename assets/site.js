@@ -753,6 +753,7 @@
   }
 
   function injectMealPlanner(lang) {
+    if (lang === "en") return;
     if (!isLocalizedHomePage(lang)) return;
     if (document.querySelector(".meal-planner-panel")) return;
 
@@ -778,6 +779,10 @@
   }
 
   function buildLocalizedPath(targetLang) {
+    // English-only tools have no translated detail pages.
+    if (document.body.hasAttribute("data-english-tool") && targetLang !== "en") {
+      return `/${targetLang}/calculators/`;
+    }
     const path = location.pathname || "/";
     const parts = path.split("/").filter(Boolean);
     const currentRoot = normalizeLang(parts[0] || "");
@@ -919,8 +924,6 @@
     });
     const copy = footerCopy(lang);
     const friendlyLinks = [
-      { label: "天马黑珍珠 社群", href: "https://tmhzz.com/" },
-      { label: "HAIMA 投资理财社群", href: "https://www.vooqqqm.com/" },
       { label: "Calcwisehub", href: "https://calcwisehub.com/" }
     ];
     const footer = document.createElement("footer");
