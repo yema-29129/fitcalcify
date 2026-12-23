@@ -1274,13 +1274,14 @@ footer {
 .footer-panels {
   display: grid;
   gap: 24px;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1.15fr) 240px;
+  grid-template-columns: minmax(0, 1fr) 220px;
   align-items: start;
 }
 
 .footer-brand {
   display: grid;
   gap: 18px;
+  max-width: 720px;
 }
 
 .footer-note,
@@ -1308,10 +1309,8 @@ footer {
 }
 
 .footer-links-block {
-  width: 240px;
+  width: 220px;
   justify-self: end;
-  margin-left: auto;
-  transform: translateX(42px);
 }
 
 .footer-friends {

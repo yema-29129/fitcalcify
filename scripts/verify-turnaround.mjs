@@ -12,7 +12,7 @@ const matches = (html, regex) => Array.from(html.matchAll(regex), m => m[1]);
 const visible = html => html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
   .replace(/<!--[\s\S]*?-->|<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
   .replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&#39;', "'");
-const blocked = ['天马' + '黑珍珠', 'HAI' + 'MA', 'tmh' + 'zz.com', 'voo' + 'qqqm.com'];
+const blocked = ['天马' + '黑珍珠', 'HAI' + 'MA', 'tmh' + 'zz.com', 'voo' + 'qqqm.com', 'calcwise' + 'hub'];
 function checkLinks(html, name) {
   for (const token of blocked) assert.ok(!html.toLowerCase().includes(token.toLowerCase()), `Removed link found in ${name}`);
 }
@@ -46,7 +46,7 @@ for (const file of walkHtml(root)) {
   const canonical = html.match(/<link\b[^>]*\srel\s*=\s*["']?canonical\b[^>]*>/gi) || [];
   assert.deepEqual(canonical, [`<link rel="canonical" href="${base + rel}">`], `Canonical mismatch in ${rel}`);
   assert.ok(head.includes(canonical[0]));
-  assert.ok(html.includes('src="/assets/site.js?v=20261224-en1"'), `Stale site.js in ${rel}`);
+  assert.ok(html.includes('src="/assets/site.js?v=20261224-en2"'), `Stale site.js in ${rel}`);
   assert.ok(!english.has(rel), `Duplicate English route ${rel}`);
   english.set(rel, html);
 }

@@ -32,7 +32,7 @@ for (const lang of ['en', ...locales]) {
     }
     let output = html.replace(head, () => next);
     if (english) {
-      output = output.replace(/(src=["']\/assets\/site\.js)(?:\?[^"']*)?(?=["'])/gi, '$1?v=20261224-en1');
+      output = output.replace(/(src=["']\/assets\/site\.js)(?:\?[^"']*)?(?=["'])/gi, '$1?v=20261224-en2');
     }
     if (output !== html) {
       fs.writeFileSync(file, output);

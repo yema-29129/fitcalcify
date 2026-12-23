@@ -923,9 +923,18 @@
       if (!node.classList.contains("site-footer")) node.remove();
     });
     const copy = footerCopy(lang);
-    const friendlyLinks = [
-      { label: "Calcwisehub", href: "https://calcwisehub.com/" }
-    ];
+    const friendlyLinks = [];
+    const friendsPanel = friendlyLinks.length
+      ? `
+          <div class="footer-note">
+            <div class="footer-friends">
+              <h3>${copy.friendTitle}</h3>
+              <div class="footer-friend-links">
+                ${friendlyLinks.map((item) => `<a href="${item.href}" target="_blank" rel="noopener noreferrer">${item.label}</a>`).join("")}
+              </div>
+            </div>
+          </div>`
+      : "";
     const footer = document.createElement("footer");
     footer.className = "site-footer";
     footer.innerHTML = `
@@ -939,15 +948,7 @@
             <div class="footer-meta">
               ${copy.meta.map((item) => `<span>${item}</span>`).join("")}
             </div>
-          </div>
-          <div class="footer-note">
-            <div class="footer-friends">
-              <h3>${copy.friendTitle}</h3>
-              <div class="footer-friend-links">
-                ${friendlyLinks.map((item) => `<a href="${item.href}" target="_blank" rel="noopener noreferrer">${item.label}</a>`).join("")}
-              </div>
-            </div>
-          </div>
+          </div>${friendsPanel}
           <div class="footer-links-block">
             <h3>${copy.infoTitle}</h3>
             <a href="${legalPath(lang, "about.html")}">${copy.about}</a>
