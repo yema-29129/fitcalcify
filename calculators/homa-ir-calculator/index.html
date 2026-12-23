@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HOMA-IR Insulin Resistance Calculator (mg/dL &amp; mmol/L) | Health Toolkit Lab</title>
+    <meta name="description" content="Calculate your HOMA-IR score from fasting glucose and fasting insulin lab results. Supports mg/dL, mmol/L, µU/mL, and pmol/L with private local lab tracking.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://fitcalcify.com/calculators/homa-ir-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Health Toolkit Lab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://fitcalcify.com/calculators/homa-ir-calculator/">
+    <meta property="og:title" content="HOMA-IR Insulin Resistance Calculator (mg/dL &amp; mmol/L) | Health Toolkit Lab">
+    <meta property="og:description" content="Calculate your HOMA-IR score from fasting glucose and fasting insulin lab results. Supports mg/dL, mmol/L, µU/mL, and pmol/L with private local lab tracking.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="HOMA-IR Insulin Resistance Calculator (mg/dL &amp; mmol/L) | Health Toolkit Lab">
+    <meta name="twitter:description" content="Calculate your HOMA-IR score from fasting glucose and fasting insulin lab results. Supports mg/dL, mmol/L, µU/mL, and pmol/L with private local lab tracking.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/styles.css?v=20261224-a1">
+    <link rel="stylesheet" href="/assets/css/turnaround-tools.css?v=20261224-a1">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "HOMA-IR Calculator",
+      "description": "Calculate your HOMA-IR score from fasting glucose and fasting insulin lab results. Supports mg/dL, mmol/L, µU/mL, and pmol/L with private local lab tracking.",
+      "url": "https://fitcalcify.com/calculators/homa-ir-calculator/",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I calculate HOMA-IR with A1C instead of fasting glucose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A1C reflects glucose exposure over several weeks. This equation requires glucose and insulin measured together after fasting. An average inferred from A1C cannot replace that sample."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a glucose meter reading from home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the laboratory glucose result from the insulin draw. A fingerstick taken before leaving home may differ because of timing, sample type and measurement method."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does HOMA-IR work if I inject insulin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Injected insulin can affect the feedback the equation assumes, and laboratory assays detect insulin products differently. Ask your diabetes team which measurements are useful for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my clinic report a different HOMA2 score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HOMA2 uses a more detailed computer model. Check which version your clinic used and keep the same method when comparing results over time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a high score mean I have prediabetes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Clinicians use tests such as fasting plasma glucose, A1C or an oral glucose tolerance test to assess prediabetes. Bring the original report so they can review both measurements in context."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fitcalcify.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "All calculators",
+          "item": "https://fitcalcify.com/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "HOMA-IR Calculator",
+          "item": "https://fitcalcify.com/calculators/homa-ir-calculator/"
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body class="fc-page" data-english-tool>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Health Toolkit Lab</span></a>
+        <nav class="nav-links">
+          <a href="/">Home</a>
+          <a href="/calculators/">All calculators</a>
+          <a href="/disclaimer/">Disclaimer</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/calculators/">All calculators</a><span>/</span><span aria-current="page">HOMA-IR</span>
+      </nav>
+      <div class="fc-layout">
+        <div class="fc-main">
+          <section class="fc-tool-card" aria-labelledby="tool-title">
+            <h1 id="tool-title">HOMA-IR Calculator</h1>
+            <p>Use fasting glucose and insulin from the same blood draw. Match both units to your lab report.</p>
+            <noscript>Enable JavaScript to run this calculator. The guide and reference table below work without it.</noscript>
+            <form id="homa-form" autocomplete="off">
+              <div class="fc-grid-2">
+                <div class="fc-field"><label for="homa-glucose">Fasting glucose</label><input type="number" inputmode="decimal" id="homa-glucose" step="0.1" min="0.1" max="10000" placeholder="e.g. 90" required></div>
+                <div class="fc-field"><label for="homa-glucose-unit">Glucose unit</label><select id="homa-glucose-unit"><option value="mgdl" selected>mg/dL</option><option value="mmol">mmol/L</option></select></div>
+                <div class="fc-field"><label for="homa-insulin">Fasting insulin</label><input type="number" inputmode="decimal" id="homa-insulin" step="0.1" min="0.1" max="100000" placeholder="e.g. 10" required></div>
+                <div class="fc-field"><label for="homa-insulin-unit">Insulin unit</label><select id="homa-insulin-unit"><option value="uumL" selected>µU/mL (mIU/L)</option><option value="pmol">pmol/L</option></select></div>
+              </div>
+              <p id="homa-conversion" class="fc-disclaimer-banner" hidden>We divide pmol/L by 6.945. Some labs use 6.00. Check your lab’s factor or enter its µU/mL value directly.</p>
+              <div class="fc-form-actions">
+                <button class="fc-btn-primary" type="submit">Calculate HOMA-IR</button>
+                <span class="fc-privacy-badge">Results stay in this browser. Saving is optional.</span>
+              </div>
+            </form>
+            <div id="homa-result" aria-live="polite" hidden></div>
+          </section>
+          <div id="homa-tracker"></div>
+          <article class="fc-guide-article" id="guide">
+            <h2>What fasting glucose and insulin tell you together</h2>
+            <p>Two people can each have a fasting glucose of 90 mg/dL. One has a fasting insulin of 5 µU/mL and the other has 15 µU/mL. Their HOMA-IR scores are 1.11 and 3.33. The difference raises a useful question for the second person. How much insulin does the pancreas need to release to keep glucose at that level?</p>
+            <p>HOMA-IR stands for <strong>Homeostatic Model Assessment for Insulin Resistance</strong>. In 1985, Matthews and colleagues described a model of the feedback between insulin and glucose in the fasting state. This calculator uses the original simplified equation, sometimes called HOMA1-IR. It gives an indirect estimate of insulin resistance from two lab values taken together.</p>
+
+            <h3>Why a normal glucose result can accompany high insulin</h3>
+            <p>Between meals, your liver releases glucose into the bloodstream. Insulin signals the liver to slow that release and helps tissues take up glucose. When cells respond less effectively to insulin, the pancreas may produce more. This response, called <strong>compensatory hyperinsulinemia</strong>, can keep fasting glucose and A1C within their usual ranges for a time.</p>
+            <p>Researchers following the Whitehall II cohort observed changes in insulin sensitivity years before some participants developed type 2 diabetes. A fasting insulin measurement may therefore reveal a change before glucose rises substantially. A single pair of readings cannot tell you when that change began, whether it will persist or whether you will develop diabetes.</p>
+
+            <h3>Check the units before you calculate</h3>
+            <p>Find the glucose and insulin results from the same fasting blood draw. Read the units printed beside each number. A lab may report glucose in milligrams per deciliter and insulin in picomoles per liter, so check each field independently.</p>
+            <div class="fc-formula-box">
+              <p><strong>US formula</strong><br>Glucose (mg/dL) × Insulin (µU/mL) ÷ 405</p>
+              <p><strong>International formula</strong><br>Glucose (mmol/L) × Insulin (µU/mL) ÷ 22.5</p>
+              <p><strong>Legacy insulin conversion used here</strong><br>Insulin (pmol/L) ÷ 6.945 = Insulin (µU/mL)</p>
+            </div>
+            <p>For example, 90 × 10 ÷ 405 gives 2.22. The international equation gives the same rounded score for 5.0 × 10 ÷ 22.5. The two divisors differ by a factor of 18. This tool multiplies glucose in mmol/L by 18.0182 before applying the US formula, so the last decimal may occasionally differ from a direct calculation using 22.5.</p>
+            <p><strong>Insulin units need extra care.</strong> The numeric value in mIU/L equals the value in µU/mL. For pmol/L, this tool uses the older divisor 6.945. Knopp and colleagues recommend 6.00 for human insulin. The choice matters. For example, 60 pmol/L gives 8.64 µU/mL here and 10 µU/mL with 6.00. Ask the laboratory which convention it uses. If it uses a different factor, request the lab’s value in µU/mL and enter that directly.</p>
+
+            <h3>How to read your score</h3>
+            <p>The bands below explain how this calculator groups results. They have no universal diagnostic status. Research thresholds vary with age, population, laboratory methods and the question being studied. In the Spanish EPIRCE study, researchers obtained cutoffs of 3.46 and 2.05 from the same population by changing the criteria they used.</p>
+            <div id="reference" class="fc-ref-table" role="region" aria-labelledby="homa-ranges" tabindex="0">
+              <table>
+                <caption id="homa-ranges">HOMA-IR Score Reference Ranges &amp; Clinical Interpretation Context</caption>
+                <thead><tr><th scope="col">Score band</th><th scope="col">Possible interpretation</th><th scope="col">What to check</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">&lt; 1.0</th><td>Low fasting insulin relative to glucose can reflect high sensitivity.</td><td>If glucose is high, ask whether the pancreas is producing enough insulin.</td></tr>
+                  <tr><th scope="row">1.0–1.9</th><td>Values in this band occur in many healthy adults.</td><td>Compare with your previous results and the laboratory’s own ranges.</td></tr>
+                  <tr><th scope="row">2.0–2.9</th><td>Possible reduced insulin sensitivity, depending on context.</td><td>Review fasting conditions, A1C and triglycerides with your clinician.</td></tr>
+                  <tr><th scope="row">≥ 3.0</th><td>A higher product of fasting glucose and insulin.</td><td>Check the units and ask whether repeat or additional testing would help.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The middle bands include all values below the start of the next band. A score of 1.98 falls in the second band, for example. Moving from 1.98 to 2.01 changes the displayed label, but such a small difference may reflect ordinary variation.</p>
+
+            <h3>Fasting lab preparation checklist</h3>
+            <ul>
+              <li>Confirm the lab’s fasting instructions, usually <strong>8–12 hours</strong> with plain water only. Ask for individual guidance if fasting could cause low blood sugar.</li>
+              <li>Leave coffee, gum, smoking and exercise until after the draw. A strenuous workout can temporarily change glucose and insulin levels.</li>
+              <li>Tell the lab about biotin in multivitamins and hair or nail supplements. It can interfere with some insulin assays. Ask about timing before your appointment.</li>
+              <li>Check medication instructions with your prescriber. Never skip a prescribed dose on your own to get a fasting result.</li>
+              <li>If you ate, were ill or had an unusual morning, tell the collection team so they can advise whether to reschedule.</li>
+            </ul>
+
+            <h3>Compare like with like</h3>
+            <p>The log records the day you save a result. If you are entering older tests, keep the original collection dates on your reports. A line joining several scores shows the order you saved them, even when the blood draws were months apart. Bring the reports to your appointment so the clinician can check the assays, units and collection dates.</p>
+
+            <h2 id="questions">Frequently asked questions</h2>
+            <div class="fc-faq-list">
+              <details><summary>Can I calculate HOMA-IR with A1C instead of fasting glucose?</summary><p>No. A1C reflects glucose exposure over several weeks. This equation requires glucose and insulin measured together after fasting. An average inferred from A1C cannot replace that sample.</p></details>
+              <details><summary>Can I use a glucose meter reading from home?</summary><p>Use the laboratory glucose result from the insulin draw. A fingerstick taken before leaving home may differ because of timing, sample type and measurement method.</p></details>
+              <details><summary>Does HOMA-IR work if I inject insulin?</summary><p>Injected insulin can affect the feedback the equation assumes, and laboratory assays detect insulin products differently. Ask your diabetes team which measurements are useful for you.</p></details>
+              <details><summary>Why does my clinic report a different HOMA2 score?</summary><p>HOMA2 uses a more detailed computer model. Check which version your clinic used and keep the same method when comparing results over time.</p></details>
+              <details><summary>Does a high score mean I have prediabetes?</summary><p>No. Clinicians use tests such as fasting plasma glucose, A1C or an oral glucose tolerance test to assess prediabetes. Bring the original report so they can review both measurements in context.</p></details>
+            </div>
+
+            <div class="fc-citations">
+              <h3>Clinical and laboratory references</h3>
+              <ul>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/3899825/">Matthews et al., original HOMA model, Diabetologia</a> (1985)</li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/15161807/">Wallace et al., use and limitations of HOMA modeling</a> (2004)</li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/19515410/">Whitehall II study of changes before diabetes diagnosis</a> (2009)</li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/24131857/">EPIRCE study of HOMA-IR thresholds</a> (2013)</li>
+                <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6501531/">Knopp et al., human insulin conversion factors</a></li>
+                <li><a href="https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/">MedlinePlus fasting instructions</a> and <a href="https://www.mayocliniclabs.com/test-catalog/overview/800257/insulin-serum">Mayo Clinic Laboratories insulin test preparation</a></li>
+              </ul>
+            </div>
+            <p class="fc-disclaimer-banner"><strong>Educational use only.</strong> This score cannot diagnose insulin resistance, prediabetes or diabetes. Discuss results with a qualified clinician before making treatment decisions.</p>
+          </article>
+          <section class="fc-related">
+            <h2>Related calculators</h2>
+            <div class="fc-related-grid">
+              <a href="/calculators/glp1-protein-calculator/">GLP-1 Daily Protein <span aria-hidden="true">→</span></a>
+              <a href="/calculators/a1c-to-eag-calculator/">A1C to eAG <span aria-hidden="true">→</span></a>
+              <a href="/calculators/glycemic-load-calculator/">Glycemic Load <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>
+        <aside class="fc-side">
+          <div class="fc-art fc-art-homa"><img src="/assets/art/homa.svg" alt="" width="180" height="110"></div>
+          <h2>Check your lab report</h2>
+          <p>HOMA-IR has no universal diagnostic cutoff. Your laboratory method and fasting conditions affect how to interpret a score.</p>
+          <nav aria-label="On this page" class="fc-jumps">
+            <a href="#guide">How it works</a>
+            <a href="#reference">Score ranges</a>
+            <a href="#questions">Frequently asked questions</a>
+          </nav>
+        </aside>
+      </div>
+      <div id="homa-monetize"></div>
+    </main>
+    <script src="/assets/site.js?v=20261224-a1"></script>
+    <script type="module">
+      import { initHomaIrCalculator } from '/assets/js/calc-homa-ir.js';
+      initHomaIrCalculator();
+    </script>
+  </body>
+</html>

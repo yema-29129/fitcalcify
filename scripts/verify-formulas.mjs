@@ -1,10 +1,11 @@
 // Offline regression checks, run directly or imported by verify-turnaround.mjs.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { computeGlp1Protein } from '../en/assets/js/calc-glp1-protein.js';
-import { computeHomaIr } from '../en/assets/js/calc-homa-ir.js';
-import { a1cToEag, eagToA1c } from '../en/assets/js/calc-a1c-eag.js';
-import { computeFoodGl, classifyGl, PRESET_FOODS } from '../en/assets/js/calc-glycemic-load.js';
+import { computeGlp1Protein } from '../assets/js/calc-glp1-protein.js';
+import { computeHomaIr } from '../assets/js/calc-homa-ir.js';
+import { a1cToEag, eagToA1c } from '../assets/js/calc-a1c-eag.js';
+import { computeFoodGl, classifyGl, PRESET_FOODS } from '../assets/js/calc-glycemic-load.js';
+import { computeBmr, computeTdee, computeBmi, computeMacros } from '../assets/js/formulas.js';
 import worker from '../rapidapi-worker/index.js';
 
 // Fixed expectations catch a shared formula drifting in both the browser and the API.
@@ -124,6 +125,34 @@ for (const invalid of [
   'glycemic-load?gi=50&carbs=10&fiber=bad',
 ]) await check(`/v1/${invalid}`, 400);
 
-console.log(`Passed calculator formulas, 10 food presets, Wrangler settings and ${requestCount} Worker requests.`);
+// Core Body & Energy formula unit tests (BMR, TDEE, BMI/WHtR, Weight-Anchored Macros)
+const bmrRes = computeBmr({ sex: 'male', age: 35, weightKg: 80, heightCm: 180 });
+assert.equal(bmrRes.mifflinBmr, 1755);
+assert.equal(bmrRes.primaryBmr, 1755);
+assert.equal(bmrRes.katchBmr, null);
+
+const bmrLean = computeBmr({ sex: 'female', age: 36, weightKg: 75, heightCm: 168, bodyFatPercent: 28 });
+assert.equal(bmrLean.leanMassKg, 54);
+assert.equal(bmrLean.katchBmr, 1536);
+assert.equal(bmrLean.primaryBmr, 1536);
+
+const tdeeRes = computeTdee({ sex: 'male', age: 35, weightKg: 80, heightCm: 180, activity: 'moderate' });
+assert.equal(tdeeRes.tdee, Math.round(1755 * 1.55));
+assert.equal(tdeeRes.moderateCut, tdeeRes.tdee - 500);
+
+const bmiRes = computeBmi({ weightKg: 75, heightCm: 170, waistCm: 82, cutoff: 'who' });
+assert.equal(bmiRes.bmi, 26);
+assert.equal(bmiRes.whtr, 0.48);
+assert.equal(bmiRes.badgeClass, 'fc-badge-warn');
+const bmiAsian = computeBmi({ weightKg: 68, heightCm: 170, cutoff: 'asian' });
+assert.equal(bmiAsian.bmi, 23.5);
+assert.equal(bmiAsian.badgeClass, 'fc-badge-warn');
+
+const macroRes = computeMacros({ sex: 'female', age: 36, weightKg: 79.4, heightCm: 167.6, activity: 'moderate', goal: 'cut', style: 'balanced', meals: 3 });
+assert.ok(macroRes.proteinG >= 120 && macroRes.proteinG <= 150);
+assert.equal(macroRes.targetKcal, macroRes.proteinG * 4 + macroRes.carbsG * 4 + macroRes.fatG * 9);
+assert.ok(macroRes.fiberG >= 25);
+
+console.log(`Passed all 8 calculator formulas, 10 food presets, Wrangler settings and ${requestCount} Worker requests.`);
 
 await import("./verify-tracker.mjs");

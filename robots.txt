@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Host: fitcalcify.com
 Sitemap: https://fitcalcify.com/sitemap.xml

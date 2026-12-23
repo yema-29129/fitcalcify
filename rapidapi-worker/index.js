@@ -1,4 +1,4 @@
-import { a1cToEag, computeFoodGl, computeGlp1Protein, computeHomaIr, glLevel } from '../en/assets/js/formulas.js';
+import { a1cToEag, computeFoodGl, computeGlp1Protein, computeHomaIr, glLevel } from '../assets/js/formulas.js';
 
 const headers = {
   'Access-Control-Allow-Origin': '*',

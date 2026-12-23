@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { resolveObjectURL } from 'node:buffer';
-import { LocalHealthTracker } from '../en/assets/js/local-tracker.js';
+import { LocalHealthTracker } from '../assets/js/local-tracker.js';
 
 // Replace browser APIs only for the synchronous test. Preserve even accessor-only globals.
 const original = new Map();

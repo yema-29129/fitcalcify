@@ -1,378 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://fitcalcify.com/en/</loc>
+    <loc>https://fitcalcify.com/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/a1c-to-eag-calculator.html</loc>
+    <loc>https://fitcalcify.com/calculators/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://fitcalcify.com/calculators/glp1-protein-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/glp1-protein-calculator.html</loc>
+    <loc>https://fitcalcify.com/calculators/homa-ir-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/glycemic-load-calculator.html</loc>
+    <loc>https://fitcalcify.com/calculators/a1c-to-eag-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/homa-ir-calculator.html</loc>
+    <loc>https://fitcalcify.com/calculators/glycemic-load-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/about.html</loc>
+    <loc>https://fitcalcify.com/calculators/tdee-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/</loc>
+    <loc>https://fitcalcify.com/calculators/macro-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/bedtime-calculator.html</loc>
+    <loc>https://fitcalcify.com/calculators/bmr-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/bmi.html</loc>
+    <loc>https://fitcalcify.com/calculators/bmi-calculator/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/bmr.html</loc>
+    <loc>https://fitcalcify.com/about/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/body-fat.html</loc>
+    <loc>https://fitcalcify.com/disclaimer/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/body-shape.html</loc>
+    <loc>https://fitcalcify.com/privacy/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/burnout-self-assessment.html</loc>
+    <loc>https://fitcalcify.com/terms/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://fitcalcify.com/en/calculators/caffeine-intake.html</loc>
+    <loc>https://fitcalcify.com/contact/</loc>
     <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/calorie-deficit.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/calorie-needs.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/calorie-surplus.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/carb-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/cheat-meal-planner.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/conception-date-estimator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/cycle-length-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/cycle-regularity-checker.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/cycling-calories.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/daily-energy-score.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/daily-nutrition-tracker.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/due-date-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/fasting-window-timer.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/fat-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/fertility-window-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/fiber-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/healthy-eating-score.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/healthy-habit-score.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/healthy-weight-range.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/heart-rate-zones.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/hydration-level-checker.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/ideal-weight.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/intermittent-fasting.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/jet-lag-recovery.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/lean-body-mass.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/macro-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/meal-calorie-split.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/nap-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/one-rep-max.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/ovulation-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/period-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/pms-symptom-tracker.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/portion-size.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/pregnancy-week-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/pregnancy-weight-gain-calculator.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/protein-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/running-pace.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/screen-time-health-risk.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/sitting-time-risk.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/sleep-consistency-tracker.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/sleep-cycle.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/sleep-debt.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/sodium-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/stress-level-self-check.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/sugar-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/target-heart-rate.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/tdee-meal-planner.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/tdee.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/vo2-max.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/waist-height-ratio.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/wake-up-time.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/walking-calories.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/water-intake.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/weekly-diet-planner.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/weight-loss-timeline.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/calculators/workout-volume.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/contact.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/disclaimer.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/privacy.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/terms.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fitcalcify.com/en/womens-health-tools/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.6</priority>
+    <priority>0.4</priority>
   </url>
 </urlset>

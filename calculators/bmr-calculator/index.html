@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BMR Calculator — Mifflin-St Jeor, Harris-Benedict & Katch-McArdle Compared | Health Toolkit Lab</title>
+    <meta name="description" content="Calculate your resting Basal Metabolic Rate (BMR) and hourly calorie burn across Mifflin-St Jeor, Revised Harris-Benedict, and Katch-McArdle lean-mass formulas.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://fitcalcify.com/calculators/bmr-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Health Toolkit Lab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://fitcalcify.com/calculators/bmr-calculator/">
+    <meta property="og:title" content="BMR Calculator — Mifflin-St Jeor, Harris-Benedict & Katch-McArdle Compared | Health Toolkit Lab">
+    <meta property="og:description" content="Calculate your resting Basal Metabolic Rate (BMR) and hourly calorie burn across Mifflin-St Jeor, Revised Harris-Benedict, and Katch-McArdle lean-mass formulas.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="BMR Calculator — Mifflin-St Jeor, Harris-Benedict & Katch-McArdle Compared | Health Toolkit Lab">
+    <meta name="twitter:description" content="Calculate your resting Basal Metabolic Rate (BMR) and hourly calorie burn across Mifflin-St Jeor, Revised Harris-Benedict, and Katch-McArdle lean-mass formulas.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/styles.css?v=20261224-a1">
+    <link rel="stylesheet" href="/assets/css/turnaround-tools.css?v=20261224-a1">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "BMR Calculator (Basal Metabolic Rate)",
+  "description": "Calculate your resting Basal Metabolic Rate (BMR) and hourly calorie burn across Mifflin-St Jeor, Revised Harris-Benedict, and Katch-McArdle lean-mass formulas.",
+  "url": "https://fitcalcify.com/calculators/bmr-calculator/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should I ever eat fewer calories than my BMR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your BMR is what your organs and tissues require at complete rest, before counting standing, walking, or digestion. Eating below BMR for extended periods without medical monitoring increases lean tissue breakdown, fatigue, hair shedding, and hormonal disruption. Set your fat-loss deficit from your TDEE—not by subtracting calories from your BMR."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Harris-Benedict give me a higher number than Mifflin-St Jeor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The original Harris-Benedict cohort (1919) and its 1984 revision sampled leaner populations at a time when average body fat percentages at any given body weight were lower. Mifflin-St Jeor (1990) reflects modern adult body composition more accurately in clinical calorimetry trials."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is entering body fat percentage from a home smart scale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consumer bioelectrical impedance (BIA) scales fluctuate by 2% to 5% depending on morning hydration, glycogen levels, and foot moisture. Unless you have a consistent DEXA scan or experienced skinfold assessment, Mifflin-St Jeor is usually more reliable than feeding a noisy BIA percentage into Katch-McArdle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does thyroid condition or PCOS change my true BMR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Untreated hypothyroidism can lower resting metabolic rate by 15% to 30%, while hyperthyroidism raises it substantially. Some studies in insulin-resistant PCOS phenotypes also report mild RMR differences. If your weight trend consistently diverges from predicted targets despite accurate food weighing, request formal lab evaluation—or indirect calorimetry—from your physician."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does muscle loss on GLP-1 medications lower my BMR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any significant weight reduction lowers total BMR because a smaller body requires less energy to maintain. Preserving lean skeletal muscle through 1.2–1.6 g/kg reference-weight protein and resistance training minimizes unnecessary drops in resting energy expenditure."
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fitcalcify.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "All calculators",
+      "item": "https://fitcalcify.com/calculators/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "BMR Calculator (Basal Metabolic Rate)",
+      "item": "https://fitcalcify.com/calculators/bmr-calculator/"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body class="fc-page" data-english-tool>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Health Toolkit Lab</span></a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/calculators/">All calculators</a>
+          <a href="/disclaimer/">Disclaimer</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/calculators/">All calculators</a><span>/</span><span aria-current="page">BMR Calculator</span>
+      </nav>
+      <div class="fc-layout">
+        <div class="fc-main">
+          <section class="fc-tool-card" aria-labelledby="tool-title">
+            <h1 id="tool-title">BMR Calculator (Basal Metabolic Rate)</h1>
+            <p>Compare your resting 24-hour and hourly calorie baseline across three peer-reviewed metabolic equations.</p>
+            <noscript>Enable JavaScript to run this calculator. The clinical guide and formula comparison table below work without it.</noscript>
+            <form id="bmr-form" autocomplete="off">
+              <div class="fc-grid-2">
+                <div class="fc-field"><label for="bmr-unit">Measurement units</label><select id="bmr-unit"><option value="imperial" selected>US / Imperial (lb, ft/in)</option><option value="metric">Metric (kg, cm)</option></select></div>
+                <div class="fc-field"><label for="bmr-sex">Biological sex</label><select id="bmr-sex"><option value="female" selected>Female</option><option value="male">Male</option></select></div>
+                <div class="fc-field"><label for="bmr-age">Age (years)</label><input type="number" inputmode="numeric" id="bmr-age" min="18" max="100" step="1" value="36" required></div>
+                <div class="fc-field"><label for="bmr-weight">Body weight (lb)</label><input type="number" inputmode="decimal" id="bmr-weight" min="50" max="1500" step="0.1" value="175" required></div>
+                <div class="fc-field" id="bmr-ft-wrap"><label for="bmr-ft">Height (feet)</label><input type="number" inputmode="numeric" id="bmr-ft" min="3" max="8" step="1" value="5" required></div>
+                <div class="fc-field" id="bmr-in-wrap"><label for="bmr-in">Height (inches)</label><input type="number" inputmode="decimal" id="bmr-in" min="0" max="11.9" step="0.5" value="6"></div>
+                <div class="fc-field" id="bmr-cm-wrap" hidden><label for="bmr-cm">Height (cm)</label><input type="number" inputmode="decimal" id="bmr-cm" min="100" max="250" step="0.5" value="168"></div>
+                <div class="fc-field"><label for="bmr-bf">Body fat % (optional — enables Katch-McArdle)</label><input type="number" inputmode="decimal" id="bmr-bf" min="3" max="70" step="0.5" placeholder="e.g. 28"></div>
+              </div>
+              <div class="fc-form-actions">
+                <button class="fc-btn-primary" type="submit">Calculate BMR</button>
+                <span class="fc-privacy-badge">100% browser-local · Save &amp; compare over time</span>
+              </div>
+            </form>
+            <div id="bmr-result" aria-live="polite" hidden></div>
+          </section>
+          <div id="bmr-tracker"></div>
+          <article class="fc-guide-article" id="guide">
+            <h2>What Basal Metabolic Rate tells you about your cellular energy floor</h2>
+            <p>Basal Metabolic Rate (BMR) is the minimum energy your body requires over 24 hours to keep you alive while awake, supine, fasted, and resting in a comfortable, thermoneutral room. Even if you never took a single step all day, your cells must continuously pump sodium and potassium ions across membranes, circulate blood, filter plasma through the kidneys, remodel bone and protein tissues, and maintain core body temperature near 98.6°F (37°C).</p>
+            <p>In hospital and exercise-science laboratories, clinicians distinguish strict <strong>Basal Metabolic Rate</strong>—measured early in the morning after an overnight inpatient stay and a 12-hour fast—from <strong>Resting Metabolic Rate (RMR)</strong>, which is measured via a ventilated hood or metabolic cart after a person travels quietly to an outpatient clinic and rests for 20 to 30 minutes. Outpatient RMR typically runs about 5% to 10% higher than strict inpatient BMR because of light morning movement and residual digestive activity. Most modern predictive equations, including Mifflin-St Jeor, technically estimate outpatient RMR, though nutrition apps and clinicians routinely use the two terms interchangeably for meal planning.</p>
+
+            <h3>Where your resting calories actually go</h3>
+            <p>Popular fitness articles often claim that building five pounds of muscle turns your body into a "calorie-burning furnace" burning hundreds of extra resting calories per day. Organ-tissue modeling by Zhiming Wang and colleagues at Columbia University provides much clearer physiological numbers. High-metabolic-rate internal organs—the liver (~200 kcal/kg/day), brain (~240 kcal/kg/day), heart (~440 kcal/kg/day), and kidneys (~440 kcal/kg/day)—make up less than 6% of total adult body weight yet consume roughly 60% to 70% of resting energy.</p>
+            <p>By comparison, resting skeletal muscle burns approximately <strong>13 kcal per kilogram per day</strong> (~6 kcal per pound), while adipose fat tissue burns roughly <strong>4.5 kcal per kilogram per day</strong> (~2 kcal per pound). Gaining or preserving 10 pounds (4.5 kg) of skeletal muscle adds about 60 calories per day to resting BMR—modest at rest, yet vital when combined with the extra energy muscles expend during movement, improved glucose disposal, and stronger insulin sensitivity.</p>
+
+            <h3>Comparing the three major clinical BMR equations</h3>
+            <p>No single regression formula fits every body type identically because equations were derived from different cohorts across a century of nutrition research. Reviewing all three side by side gives you a realistic confidence band rather than false single-calorie precision.</p>
+            <div class="fc-formula-box">
+              <strong>Three Peer-Reviewed Resting Metabolic Equations</strong>
+              <p><strong>Mifflin-St Jeor (1990):</strong> 10W + 6.25H − 5A + 5 (men) or − 161 (women)</p>
+              <p><strong>Revised Harris-Benedict (Roza &amp; Shizgal, 1984):</strong><br>Men: 88.362 + 13.397W + 4.799H − 5.677A · Women: 447.593 + 9.247W + 3.098H − 4.330A</p>
+              <p><strong>Katch-McArdle (Lean Body Mass):</strong> 370 + (21.6 × Fat-Free Mass in kg)</p>
+            </div>
+            <div id="reference" class="fc-ref-table" role="region" aria-labelledby="bmr-equations-caption" tabindex="0">
+              <table>
+                <caption id="bmr-equations-caption">Clinical BMR / RMR Equation Comparison &amp; Best Use Cases</caption>
+                <thead><tr><th scope="col">Equation</th><th scope="col">Required Inputs</th><th scope="col">Typical Tendency</th><th scope="col">Best Suited For</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Mifflin-St Jeor (1990)</th><td>Weight, height, age, sex</td><td>Closest match (±10%) in modern validation trials</td><td>General adult population across normal, overweight, and obese BMI bands when body fat % is unknown</td></tr>
+                  <tr><th scope="row">Revised Harris-Benedict (1984)</th><td>Weight, height, age, sex</td><td>Reads ~4%–6% higher in many sedentary adults</td><td>Historical comparison with older hospital nutrition charts and younger active adults</td></tr>
+                  <tr><th scope="row">Katch-McArdle</th><td>Total weight &amp; body fat %</td><td>Adjusts directly for high or low muscle-to-fat ratio</td><td>Strength athletes with high muscle mass, or individuals with DEXA / caliper body fat measurements</td></tr>
+                  <tr><th scope="row">Cunningham (1980 / 1991)</th><td>Fat-free mass (500 + 22 × FFM kg)</td><td>Reads ~130–150 kcal higher than Katch-McArdle</td><td>Endurance and high-output competitive athletes with verified DXA lean body mass</td></tr>
+                  <tr><th scope="row">Indirect Calorimetry (Lab Reference)</th><td>Measured O₂ consumption &amp; CO₂ output</td><td>Direct physiological measurement (gold standard)</td><td>Patients with thyroid disease, severe obesity, ICU nutrition, or unexplained weight plateaus</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Why age, crash dieting, and sleep alter resting metabolism</h3>
+            <p>Longitudinal doubly labeled water studies collected by Herman Pontzer and colleagues across more than 6,400 participants from 29 countries revealed a surprising finding: size-adjusted cellular metabolic rate remains remarkably stable between ages 20 and 60, before declining gradually by roughly 0.7% per year after age 60. Much of the "middle-age metabolic slowdown" people experience in their late 30s and 40s stems not from broken cellular aging, but from gradual loss of skeletal muscle (sarcopenia) combined with steep drops in daily walking and non-exercise movement.</p>
+            <p>Conversely, prolonged severe calorie restriction below your BMR triggers <strong>adaptive thermogenesis</strong>—temporary reductions in circulating triiodothyronine (T3) thyroid hormone, sympathetic nervous system tone, and leptin signaling that trim resting burn by 5% to 15% beyond what weight loss alone predicts. Pairing a sensible deficit above your BMR with sufficient sleep, protein, and resistance training keeps adaptive slowdown minimal.</p>
+
+            <h2 id="questions">Frequently asked questions</h2>
+            <div class="fc-faq-list">
+              <details><summary>Should I ever eat fewer calories than my BMR?</summary><p>Your BMR is what your organs and tissues require at complete rest, before counting standing, walking, or digestion. Eating below BMR for extended periods without medical monitoring increases lean tissue breakdown, fatigue, hair shedding, and hormonal disruption. Set your fat-loss deficit from your TDEE—not by subtracting calories from your BMR.</p></details>
+              <details><summary>Why does Harris-Benedict give me a higher number than Mifflin-St Jeor?</summary><p>The original Harris-Benedict cohort (1919) and its 1984 revision sampled leaner populations at a time when average body fat percentages at any given body weight were lower. Mifflin-St Jeor (1990) reflects modern adult body composition more accurately in clinical calorimetry trials.</p></details>
+              <details><summary>How accurate is entering body fat percentage from a home smart scale?</summary><p>Consumer bioelectrical impedance (BIA) scales fluctuate by 2% to 5% depending on morning hydration, glycogen levels, and foot moisture. Unless you have a consistent DEXA scan or experienced skinfold assessment, Mifflin-St Jeor is usually more reliable than feeding a noisy BIA percentage into Katch-McArdle.</p></details>
+              <details><summary>Does thyroid condition or PCOS change my true BMR?</summary><p>Yes. Untreated hypothyroidism can lower resting metabolic rate by 15% to 30%, while hyperthyroidism raises it substantially. Some studies in insulin-resistant PCOS phenotypes also report mild RMR differences. If your weight trend consistently diverges from predicted targets despite accurate food weighing, request formal lab evaluation—or indirect calorimetry—from your physician.</p></details>
+              <details><summary>Does muscle loss on GLP-1 medications lower my BMR?</summary><p>Any significant weight reduction lowers total BMR because a smaller body requires less energy to maintain. Preserving lean skeletal muscle through 1.2–1.6 g/kg reference-weight protein and resistance training minimizes unnecessary drops in resting energy expenditure.</p></details>
+            </div>
+
+            <div class="fc-citations">
+              <h3>Peer-reviewed research and clinical references</h3>
+              <ul>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="noopener noreferrer" target="_blank">Mifflin MD et al., A new predictive equation for resting energy expenditure in healthy individuals</a> (<em>Am J Clin Nutr</em>, 1990)</li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/6741850/" rel="noopener noreferrer" target="_blank">Roza AM &amp; Shizgal HM, The Harris Benedict equation reevaluated</a> (<em>Am J Clin Nutr</em>, 1984)</li>
+                <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2980962/" rel="noopener noreferrer" target="_blank">Wang Z et al., Specific metabolic rates of major organs and tissues across adulthood</a> (<em>Am J Clin Nutr</em>, 2010)</li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/34385400/" rel="noopener noreferrer" target="_blank">Pontzer H et al., Daily energy expenditure through the human life course</a> (<em>Science</em>, 2021)</li>
+              </ul>
+            </div>
+            <p class="fc-disclaimer-banner"><strong>Non-medical educational estimate.</strong> Resting metabolic formulas cannot diagnose thyroid, endocrine, or metabolic disorders. Never start a Very-Low-Calorie Diet below BMR without direct physician supervision.</p>
+          </article>
+          <section class="fc-related">
+            <h2>Related calculators</h2>
+            <div class="fc-related-grid">
+              <a href="/calculators/tdee-calculator/">TDEE Maintenance Calculator <span aria-hidden="true">→</span></a>
+              <a href="/calculators/macro-calculator/">Daily Macro Calculator <span aria-hidden="true">→</span></a>
+              <a href="/calculators/glp1-protein-calculator/">GLP-1 Daily Protein <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>
+        <aside class="fc-side">
+          <div class="fc-art fc-art-bmr"><img src="/assets/art/bmr.svg" alt="" width="180" height="110"></div>
+          <h2>Your resting baseline</h2>
+          <p>BMR reflects energy spent at complete physical and digestive rest—not your full daily calorie budget. Multiply BMR by activity in the TDEE calculator to plan meals.</p>
+          <nav aria-label="On this page" class="fc-jumps">
+            <a href="#guide">What BMR measures</a>
+            <a href="#reference">Equation comparison table</a>
+            <a href="#questions">Frequently asked questions</a>
+          </nav>
+        </aside>
+      </div>
+      <div id="bmr-monetize"></div>
+    </main>
+    <script src="/assets/site.js?v=20261224-a1"></script>
+    <script type="module">
+      import { initBmrCalculator } from '/assets/js/calc-bmr.js';
+      initBmrCalculator();
+    </script>
+  </body>
+</html>

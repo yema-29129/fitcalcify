@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BMI & Waist-to-Height Ratio Calculator (WHO, CDC & Asian Cutoffs) | Health Toolkit Lab</title>
+    <meta name="description" content="Calculate Adult Body Mass Index (BMI), healthy reference weight range, and Waist-to-Height Ratio (WHtR) using standard WHO/CDC or WHO Asian metabolic cutoffs.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://fitcalcify.com/calculators/bmi-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Health Toolkit Lab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://fitcalcify.com/calculators/bmi-calculator/">
+    <meta property="og:title" content="BMI & Waist-to-Height Ratio Calculator (WHO, CDC & Asian Cutoffs) | Health Toolkit Lab">
+    <meta property="og:description" content="Calculate Adult Body Mass Index (BMI), healthy reference weight range, and Waist-to-Height Ratio (WHtR) using standard WHO/CDC or WHO Asian metabolic cutoffs.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="BMI & Waist-to-Height Ratio Calculator (WHO, CDC & Asian Cutoffs) | Health Toolkit Lab">
+    <meta name="twitter:description" content="Calculate Adult Body Mass Index (BMI), healthy reference weight range, and Waist-to-Height Ratio (WHtR) using standard WHO/CDC or WHO Asian metabolic cutoffs.">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/assets/styles.css?v=20261224-a1">
+    <link rel="stylesheet" href="/assets/css/turnaround-tools.css?v=20261224-a1">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "BMI & Waist-to-Height Metabolic Screening Calculator",
+  "description": "Calculate Adult Body Mass Index (BMI), healthy reference weight range, and Waist-to-Height Ratio (WHtR) using standard WHO/CDC or WHO Asian metabolic cutoffs.",
+  "url": "https://fitcalcify.com/calculators/bmi-calculator/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can this adult BMI calculator be used for children, teens, or pregnancy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Children and adolescents aged 2 to 19 are evaluated using age- and sex-specific CDC or WHO BMI-for-age percentiles because healthy body composition shifts throughout growth. Pregnancy also invalidates standard adult BMI categories; clinicians use pre-pregnancy BMI only to guide gestational weight-gain ranges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my BMI is Overweight (26–28) but my Waist-to-Height Ratio is under 0.50?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That pattern is very common in people who lift weights or carry heavier lower-body musculature without excess abdominal visceral fat. When WHtR is under 0.50 and blood pressure, lipids, and A1C are healthy, elevated BMI rarely reflects central metabolic risk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my BMI is Normal (22–24) but my Waist-to-Height Ratio is above 0.50?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This pattern—often called central adiposity at normal weight—carries higher risk for insulin resistance and fatty liver than BMI alone suggests. Ask your clinician about fasting metabolic labs and focus on resistance training plus protein sufficiency rather than aggressive crash dieting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do GLP-1 prescriptions still rely on BMI cutoffs like 27 or 30?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FDA labeling and insurance formularies for weight-management medications (such as Wegovy and Zepbound) were approved around clinical trial inclusion criteria of BMI ≥ 30 kg/m², or BMI ≥ 27 kg/m² with at least one weight-related condition such as hypertension, dyslipidemia, or obstructive sleep apnea."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I measure BMI and waist circumference?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Checking every 2 to 4 weeks under consistent morning conditions (after using the restroom and before breakfast) captures meaningful tissue changes while filtering out daily water and digestive volume shifts."
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://fitcalcify.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "All calculators",
+      "item": "https://fitcalcify.com/calculators/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "BMI & Waist-to-Height Metabolic Screening Calculator",
+      "item": "https://fitcalcify.com/calculators/bmi-calculator/"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body class="fc-page" data-english-tool>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Health Toolkit Lab</span></a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/calculators/">All calculators</a>
+          <a href="/disclaimer/">Disclaimer</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><a href="/calculators/">All calculators</a><span>/</span><span aria-current="page">BMI & Waist-to-Height</span>
+      </nav>
+      <div class="fc-layout">
+        <div class="fc-main">
+          <section class="fc-tool-card" aria-labelledby="tool-title">
+            <h1 id="tool-title">BMI & Waist-to-Height Metabolic Screening Calculator</h1>
+            <p>Screen adult BMI alongside optional Waist-to-Height Ratio (WHtR) and population-appropriate cardiometabolic thresholds.</p>
+            <noscript>Enable JavaScript to run this calculator. The WHO/NICE reference table and clinical guide below work without it.</noscript>
+            <form id="bmi-form" autocomplete="off">
+              <div class="fc-grid-2">
+                <div class="fc-field"><label for="bmi-unit">Measurement units</label><select id="bmi-unit"><option value="imperial" selected>US / Imperial (lb, ft/in)</option><option value="metric">Metric (kg, cm)</option></select></div>
+                <div class="fc-field"><label for="bmi-cutoff">Metabolic cutoff standard</label><select id="bmi-cutoff">
+                  <option value="who" selected>Standard Adult WHO / CDC (25.0 / 30.0)</option>
+                  <option value="asian">WHO Asian / South Asian Metabolic (23.0 / 27.5)</option>
+                </select></div>
+                <div class="fc-field"><label for="bmi-weight">Body weight (lb)</label><input type="number" inputmode="decimal" id="bmi-weight" min="50" max="1500" step="0.1" value="175" required></div>
+                <div class="fc-field"><label for="bmi-waist">Waist circumference (in, optional)</label><input type="number" inputmode="decimal" id="bmi-waist" min="15" max="220" step="0.25" placeholder="e.g. 34 (at navel / midpoint)"></div>
+                <div class="fc-field" id="bmi-ft-wrap"><label for="bmi-ft">Height (feet)</label><input type="number" inputmode="numeric" id="bmi-ft" min="3" max="8" step="1" value="5" required></div>
+                <div class="fc-field" id="bmi-in-wrap"><label for="bmi-in">Height (inches)</label><input type="number" inputmode="decimal" id="bmi-in" min="0" max="11.9" step="0.5" value="7"></div>
+                <div class="fc-field" id="bmi-cm-wrap" hidden><label for="bmi-cm">Height (cm)</label><input type="number" inputmode="decimal" id="bmi-cm" min="100" max="250" step="0.5" value="170"></div>
+              </div>
+              <div class="fc-form-actions">
+                <button class="fc-btn-primary" type="submit">Calculate BMI &amp; WHtR</button>
+                <span class="fc-privacy-badge">100% browser-local · Optional local trend log</span>
+              </div>
+            </form>
+            <div id="bmi-result" aria-live="polite" hidden></div>
+          </section>
+          <div id="bmi-tracker"></div>
+          <article class="fc-guide-article" id="guide">
+            <h2>Why clinicians now pair Body Mass Index with Waist-to-Height Ratio</h2>
+            <p>Body Mass Index (BMI)—originally formulated as the Quetelet Index in the 1830s for population statistics—divides total body mass in kilograms by height in meters squared. Because it requires only a scale and a stadiometer, BMI remains the universal first-line screening index in epidemiology, primary care records, and GLP-1 or bariatric insurance eligibility criteria (commonly BMI ≥ 30, or ≥ 27 with a weight-related comorbidity).</p>
+            <p>As an individual diagnostic tool, however, BMI has two well-documented blind spots. First, it cannot distinguish dense skeletal muscle from adipose tissue: a resistance-trained athlete at 5'9" and 195 pounds with 13% body fat registers an "Overweight" BMI of 28.8 despite optimal metabolic health. Second—and far more common clinically—BMI misses <strong>normal-weight central adiposity</strong>. An adult with low muscle mass and elevated visceral fat stored around the liver and pancreas can sit inside a "Normal" BMI of 23.8 while exhibiting elevated HOMA-IR insulin resistance, high triglycerides, and prediabetic A1C.</p>
+
+            <h3>The 0.50 Waist-to-Height Ratio rule</h3>
+            <p>To solve BMI's inability to detect abdominal visceral fat, the UK National Institute for Health and Care Excellence (NICE) updated its adult obesity identification guidelines to include <strong>Waist-to-Height Ratio (WHtR)</strong> for adults with a BMI under 35. Unlike fixed waist cutoffs (40 inches for men, 35 inches for women) that penalize tall individuals and miss shorter adults, dividing waist circumference by height scales proportionally across stature, sex, and ethnicity.</p>
+            <div class="fc-formula-box">
+              <strong>Adult BMI &amp; Waist-to-Height Ratio Equations</strong>
+              <p>BMI (Metric) = Weight (kg) ÷ [Height (m)]²</p>
+              <p>BMI (US Imperial) = 703 × Weight (lb) ÷ [Height (in)]²</p>
+              <p>Waist-to-Height Ratio (WHtR) = Waist Circumference ÷ Height (in matching units)</p>
+            </div>
+            <p>To measure waist circumference reproducibly at home, stand upright, locate the midpoint halfway between the bottom of your lowest rib and the top of your hip bone (iliac crest)—roughly near navel level for most people—wrap a flexible non-stretch tape parallel to the floor without indenting the skin, and read the measurement at the end of a relaxed normal exhale.</p>
+
+            <h3>Why WHO and ADA use lower BMI action points for Asian populations</h3>
+            <p>Epidemiological cohorts across East Asian, Southeast Asian, and South Asian populations consistently show higher visceral fat percentage, liver fat accumulation, and type 2 diabetes incidence at significantly lower BMI values than European-ancestry cohorts. In response, a World Health Organization expert consultation and the American Diabetes Association (ADA) established lower metabolic screening action thresholds—flagging <strong>BMI ≥ 23.0 kg/m²</strong> (rather than 25.0) for overweight/diabetes screening in Asian adults, and <strong>BMI ≥ 27.5 kg/m²</strong> as high cardiometabolic obesity risk.</p>
+            <div id="reference" class="fc-ref-table" role="region" aria-labelledby="bmi-cutoffs-caption" tabindex="0">
+              <table>
+                <caption id="bmi-cutoffs-caption">Adult BMI Screening Categories (Standard WHO/CDC vs. WHO Asian Action Cutoffs) &amp; NICE WHtR Bands</caption>
+                <thead><tr><th scope="col">Screening Category</th><th scope="col">Standard WHO / CDC BMI</th><th scope="col">WHO Asian Metabolic BMI</th><th scope="col">NICE Waist-to-Height Ratio</th><th scope="col">Suggested Clinical Follow-Up</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Underweight</th><td>Below 18.5</td><td>Below 18.5</td><td>N/A</td><td>Assess nutritional sufficiency, unintentional weight loss, or bone density</td></tr>
+                  <tr><th scope="row">Healthy / Lower Risk</th><td>18.5 – 24.9</td><td>18.5 – 22.9</td><td>0.40 – 0.49</td><td>Maintain regular resistance + aerobic activity; check routine labs per age</td></tr>
+                  <tr><th scope="row">Overweight / Increased Risk</th><td>25.0 – 29.9</td><td>23.0 – 27.4</td><td>0.50 – 0.59</td><td>Check fasting glucose, A1C, lipid panel, blood pressure, and waist trend</td></tr>
+                  <tr><th scope="row">Obesity Class I / High Risk</th><td>30.0 – 34.9</td><td>27.5 – 32.4</td><td>0.60 or above</td><td>Comprehensive cardiometabolic evaluation; discuss structured nutrition &amp; medical options</td></tr>
+                  <tr><th scope="row">Obesity Class II &amp; III</th><td>35.0 and above</td><td>32.5 and above</td><td>0.60 or above</td><td>Multidisciplinary medical weight and cardiometabolic risk management</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Looking beyond the scale: labs that complete the picture</h3>
+            <p>A single height-to-weight ratio never tells the full story of metabolic health. Two individuals sharing a BMI of 27.5 can have completely opposite risk profiles depending on sleep quality, cardiorespiratory fitness, muscle mass, and visceral fat distribution. When evaluating whether a borderline BMI warrants intervention, clinicians look at concrete biomarkers: Hemoglobin A1C, fasting glucose and insulin (HOMA-IR), triglyceride-to-HDL cholesterol ratio, resting blood pressure, and liver enzymes (ALT/AST).</p>
+
+            <h2 id="questions">Frequently asked questions</h2>
+            <div class="fc-faq-list">
+              <details><summary>Can this adult BMI calculator be used for children, teens, or pregnancy?</summary><p>No. Children and adolescents aged 2 to 19 are evaluated using age- and sex-specific CDC or WHO BMI-for-age percentiles because healthy body composition shifts throughout growth. Pregnancy also invalidates standard adult BMI categories; clinicians use pre-pregnancy BMI only to guide gestational weight-gain ranges.</p></details>
+              <details><summary>What if my BMI is Overweight (26–28) but my Waist-to-Height Ratio is under 0.50?</summary><p>That pattern is very common in people who lift weights or carry heavier lower-body musculature without excess abdominal visceral fat. When WHtR is under 0.50 and blood pressure, lipids, and A1C are healthy, elevated BMI rarely reflects central metabolic risk.</p></details>
+              <details><summary>What if my BMI is Normal (22–24) but my Waist-to-Height Ratio is above 0.50?</summary><p>This pattern—often called central adiposity at normal weight—carries higher risk for insulin resistance and fatty liver than BMI alone suggests. Ask your clinician about fasting metabolic labs and focus on resistance training plus protein sufficiency rather than aggressive crash dieting.</p></details>
+              <details><summary>Why do GLP-1 prescriptions still rely on BMI cutoffs like 27 or 30?</summary><p>FDA labeling and insurance formularies for weight-management medications (such as Wegovy and Zepbound) were approved around clinical trial inclusion criteria of BMI ≥ 30 kg/m², or BMI ≥ 27 kg/m² with at least one weight-related condition such as hypertension, dyslipidemia, or obstructive sleep apnea.</p></details>
+              <details><summary>How often should I measure BMI and waist circumference?</summary><p>Checking every 2 to 4 weeks under consistent morning conditions (after using the restroom and before breakfast) captures meaningful tissue changes while filtering out daily water and digestive volume shifts.</p></details>
+            </div>
+
+            <div class="fc-citations">
+              <h3>Peer-reviewed research and clinical references</h3>
+              <ul>
+                <li><a href="https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html" rel="noopener noreferrer" target="_blank">U.S. Centers for Disease Control and Prevention (CDC) — Adult BMI Categories</a></li>
+                <li><a href="https://pubmed.ncbi.nlm.nih.gov/14726171/" rel="noopener noreferrer" target="_blank">WHO Expert Consultation, Appropriate body-mass index for Asian populations and its implications for policy</a> (<em>The Lancet</em>, 2004)</li>
+                <li><a href="https://www.nice.org.uk/guidance/ng246" rel="noopener noreferrer" target="_blank">UK National Institute for Health and Care Excellence (NICE) — Overweight and Obesity Management (Waist-to-Height Ratio Guidance)</a></li>
+                <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3250069/" rel="noopener noreferrer" target="_blank">Ashwell M, Gunn P &amp; Gibson S, Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors</a> (<em>Obes Rev</em>, 2012)</li>
+              </ul>
+            </div>
+            <p class="fc-disclaimer-banner"><strong>Non-medical educational estimate.</strong> BMI and Waist-to-Height Ratio are population screening tools for non-pregnant adults aged 18+ and cannot diagnose obesity-related disease or replace clinical examination.</p>
+          </article>
+          <section class="fc-related">
+            <h2>Related calculators</h2>
+            <div class="fc-related-grid">
+              <a href="/calculators/homa-ir-calculator/">HOMA-IR Insulin Resistance <span aria-hidden="true">→</span></a>
+              <a href="/calculators/a1c-to-eag-calculator/">A1C to eAG Converter <span aria-hidden="true">→</span></a>
+              <a href="/calculators/tdee-calculator/">TDEE Calorie Calculator <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>
+        <aside class="fc-side">
+          <div class="fc-art fc-art-bmi"><img src="/assets/art/bmi.svg" alt="" width="180" height="110"></div>
+          <h2>Pair BMI with waist ratio</h2>
+          <p>UK NICE and cardiometabolic guidelines recommend checking that waist circumference stays under half your height (WHtR < 0.50) alongside standard BMI.</p>
+          <nav aria-label="On this page" class="fc-jumps">
+            <a href="#guide">BMI limits & visceral fat</a>
+            <a href="#reference">WHO & Asian cutoff chart</a>
+            <a href="#questions">Frequently asked questions</a>
+          </nav>
+        </aside>
+      </div>
+      <div id="bmi-monetize"></div>
+    </main>
+    <script src="/assets/site.js?v=20261224-a1"></script>
+    <script type="module">
+      import { initBmiCalculator } from '/assets/js/calc-bmi.js';
+      initBmiCalculator();
+    </script>
+  </body>
+</html>
